@@ -3,7 +3,7 @@ name: Phase 1 - baseline verification
 on:
   push:
     branches:
-      - qa/phase-1-baseline
+      - 'qa/phase-1-*'
   workflow_dispatch:
 
 permissions:
