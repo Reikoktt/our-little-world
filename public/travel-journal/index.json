@@ -1,1 +1,32 @@
-{}
+{
+  "qa-sample-nara-2026--nara": {
+    "people": [],
+    "photos": [
+      {
+        "id": "qa-photo-sample-001",
+        "name": "QA sample image (Nara sticker asset)",
+        "author": "QA One",
+        "file": "wishes/nara.webp",
+        "preview": "wishes/nara.webp",
+        "width": 640,
+        "height": 640
+      }
+    ],
+    "comments": [
+      {
+        "id": "qa-comment-sample-001",
+        "photo": "qa-photo-sample-001",
+        "author": "QA One",
+        "text": "QA sample note — this is test content, not a real trip.",
+        "position": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    ],
+    "hidden": [],
+    "photoOrder": [
+      "qa-photo-sample-001"
+    ]
+  }
+}
